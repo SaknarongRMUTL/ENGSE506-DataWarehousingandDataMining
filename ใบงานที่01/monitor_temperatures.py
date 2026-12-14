@@ -14,4 +14,5 @@ def monitor_temperatures(temps, threshold):
 
 result = monitor_temperatures(temps, threshold)
 print(f"Input temps     : {temps}")
+print(f"Threshold       : {threshold}")
 print(f"Alert Index     : {result}")

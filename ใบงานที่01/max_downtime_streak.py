@@ -1,4 +1,3 @@
-# ใบงานที่ 1 ข้อที่ 3: คำนวณช่วงเวลาเครื่องจักรหยุดทำงานต่อเนื่องสูงสุด (max_downtime_streak)
 machine_logs = [1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1]
 
 def max_downtime_streak(machine_logs):
